@@ -2,31 +2,66 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Oslo's Website!</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17395b">
+<meta name="description" content="Oslo, International Puppy 2026. Title pins, social media, and contact.">
+<title>Oslo — International Puppy 2026</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2317395b'/%3E%3Cg fill='%2394d9ee'%3E%3Cellipse cx='14' cy='25' rx='7' ry='10' transform='rotate(-30 14 25)'/%3E%3Cellipse cx='27' cy='16' rx='7' ry='10'/%3E%3Cellipse cx='41' cy='16' rx='7' ry='10'/%3E%3Cellipse cx='52' cy='26' rx='7' ry='10' transform='rotate(30 52 26)'/%3E%3Cpath d='M32 30c-8 0-21 14-21 20 0 7 7 9 13 6 5-2 10-2 15 0 8 3 15 0 14-7-1-6-13-19-21-19z'/%3E%3C/g%3E%3C/svg%3E">
 <style>
-body {margin:0; color:#102f89; text-align:center; font-family:"Times New Roman",serif; background-color:#e5f2ff; background-image:radial-gradient(ellipse 5px 4px at 16px 20px,#91baf0 92%,transparent),radial-gradient(ellipse 2.5px 3px at 9px 14px,#91baf0 92%,transparent),radial-gradient(ellipse 2.5px 3.5px at 14px 10px,#91baf0 92%,transparent),radial-gradient(ellipse 2.5px 3.5px at 20px 10px,#91baf0 92%,transparent),radial-gradient(ellipse 2.5px 3px at 25px 14px,#91baf0 92%,transparent);background-size:47px 47px;}
-main {max-width:510px; margin:64px auto 30px; padding:26px 20px 22px; background:#f8fbff; border:5px ridge #84b9f5;box-shadow:4px 4px #7399c7;}
-h1 {font-size:clamp(34px,7vw,54px); font-style:italic; color:#1746b2; margin:0 0 14px;text-shadow:2px 2px #b7d5fb;}
-hr {border:0;border-top:3px ridge #96b8e3;margin:16px auto; width:88%;}
-h2 {font-size:25px; margin:20px 0; color:#203d7a;}
-img {max-width:100%;height:auto;}
-p {font-size:17px;}
-.credit {font-size:11px;margin:22px 0 0;color:#496187;}
-a {color:#2547b3;}
-@media(max-width:580px){main{margin:35px 15px 20px;padding:20px 12px;}}
+:root{--ink:#17395b;--paper:#fffdf5;--paws:#9cc4ce;--orange:#f6a246;--blue:#d1e4f1;--line:#17395b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Arial,Helvetica,sans-serif;background-color:#dceff0;background-image:radial-gradient(ellipse 5px 4px at 16px 20px,var(--paws) 92%,transparent),radial-gradient(ellipse 2.5px 3px at 9px 14px,var(--paws) 92%,transparent),radial-gradient(ellipse 2.5px 3.5px at 14px 10px,var(--paws) 92%,transparent),radial-gradient(ellipse 2.5px 3.5px at 20px 10px,var(--paws) 92%,transparent),radial-gradient(ellipse 2.5px 3px at 25px 14px,var(--paws) 92%,transparent);background-size:47px 47px}
+main{width:min(100% - 32px,500px);margin:28px auto;padding:24px 24px 18px;background:var(--paper);border:2px solid var(--line);box-shadow:6px 6px 0 #17395b;}
+header{text-align:center;margin-bottom:20px}
+h1{margin:0;font-family:'Arial Black',Arial,Helvetica,sans-serif;font-size:clamp(58px,13vw,85px);font-weight:950;line-height:.9;letter-spacing:-.07em;padding-right:.07em;color:var(--ink)}
+.title{margin:9px 0 0;font-weight:800;letter-spacing:.12em;font-size:clamp(11px,2.6vw,14px);text-transform:uppercase}
+.portraits{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:0 3px 23px;align-items:center}
+.photo{margin:0;background:white;border:2px solid var(--ink);padding:4px;box-shadow:3px 3px 0 var(--ink);overflow:hidden}
+.photo:first-child{transform:rotate(-2deg)}.photo:last-child{transform:rotate(2deg)}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1/1.04;object-fit:cover;object-position:50% 16%;background:#217d8d}
+.photo:last-child img{object-position:50% 28%;background:#472b2a}
+.links{display:grid;gap:10px}
+.link{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:53px;padding:12px 15px;background:var(--paper);color:var(--ink);border:2px solid var(--line);box-shadow:3px 3px 0 var(--line);text-decoration:none;text-align:left;font:inherit;font-weight:750;cursor:pointer;transition:transform .13s,box-shadow .13s,background .13s}
+.link:hover{background:var(--blue);transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--line)}.link:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--line)}
+.primary{background:var(--orange)}.primary:hover{background:#ffd18a}
+.link small{font-size:12px;font-weight:400;display:block;margin-top:3px;color:#3c5269}
+.arrow{font-size:21px;line-height:1;flex-shrink:0}
+footer{border-top:1px dashed #91a9b2;margin:20px 0 0;padding-top:13px;text-align:center}
+.email{border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:bold;padding:8px;cursor:pointer}
+.boop{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid #17395b;color:#17395b;padding:6px 10px;margin:8px 0 0;font-family:monospace;font-size:12px;cursor:pointer}.boop:hover{background:var(--blue)}
+.paw{position:relative;display:inline-block;width:19px;height:17px;flex:none;color:inherit;background:radial-gradient(ellipse 4.8px 4.4px at 9.5px 12px,currentColor 92%,transparent),radial-gradient(ellipse 2.1px 2.9px at 2.5px 6.2px,currentColor 92%,transparent),radial-gradient(ellipse 2.4px 3px at 7px 3.5px,currentColor 92%,transparent),radial-gradient(ellipse 2.4px 3px at 12.5px 3.5px,currentColor 92%,transparent),radial-gradient(ellipse 2.1px 2.9px at 17px 6.2px,currentColor 92%,transparent)}
+:focus-visible{outline:3px solid #126bc2;outline-offset:4px}
+@media(max-width:420px){main{margin:17px auto;padding:20px 15px 15px}.portraits{gap:8px;margin-bottom:18px}.link{min-height:51px}.title{letter-spacing:.08em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<h1>Oslo's Website!</h1>
-<hr>
-<h2>~ Under Construction ~</h2>
-<img src="https://dl10.glitter-graphics.net/pub/1987/1987120rsmq0hsokx.gif" alt="Animated under construction sign" width="519" height="33">
-<p>Come back soon! Woof woof!</p>
-<hr>
-<small>♡ oslo.dog ♡</small>
-<p class="credit">GIF from <a href="https://www.glitter-graphics.com/gifs/misc/46Uf-under-construction">Glitter Graphics</a></p>
+<header>
+<h1>OSLO</h1>
+<p class="title">International Puppy 2026</p>
+</header>
+<div class="portraits">
+<figure class="photo"><img src="IMG_4292.JPEG" alt="Oslo wearing a blue puppy hood and bright orange outfit" width="1333" height="2000"></figure>
+<figure class="photo"><img src="Oslo_web-3223.jpg" alt="Oslo wearing his blue puppy hood and International Puppy title sash" width="933" height="1400"></figure>
+</div>
+<nav class="links" aria-label="Oslo's links">
+<a class="link primary" href="https://forms.gle/GNDG9WHvhb3NCWqTA"><span>Buy my title pins</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="link" href="https://bsky.app/profile/oslopuppy.bsky.social"><span>Bluesky<small>@oslopuppy.bsky.social</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="link" href="https://www.instagram.com/pup_dreams"><span>Instagram<small>@pup_dreams</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="link" href="https://www.facebook.com/oslo.goodboy"><span>Facebook<small>oslo.goodboy</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+</nav>
+<footer>
+<button class="email" type="button" id="email">Send me a bark (email)</button>
+<noscript><p>Contact me on one of the social links above.</p></noscript>
+<br>
+<button class="boop" type="button" id="boop"><span class="paw" aria-hidden="true"></span><span id="boopLabel" aria-live="polite">boop!</span></button>
+</footer>
 </main>
+<script>
+// Construct the email address only when a visitor actively clicks the button.
+document.getElementById('email').addEventListener('click',()=>{const name=['oslo','puppy','bark'].join('');const host=['gmail','com'].join('.');location.href='mailto:'+name+'@'+host;});
+let boops=0;document.getElementById('boop').addEventListener('click',()=>{boops++;document.getElementById('boopLabel').textContent=boops===1?'woof!':boops+' boops!';});
+</script>
 </body>
 </html>
